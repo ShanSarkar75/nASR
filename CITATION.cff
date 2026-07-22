@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the accompanying nASR manuscript."
+title: "nASR: Trainable EEG Artifact Subspace Reconstruction"
+type: software
+version: 0.1.0
+date-released: 2026-07-20
+authors:
+  - family-names: Sarkar
+    given-names: Shantanu
+  - family-names: Contreras-Vidal
+    given-names: Jose L.
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/nASR"
+url: "https://arxiv.org/abs/2605.14941"
+keywords:
+  - EEG
+  - brain-computer interface
+  - artifact removal
+  - artifact subspace reconstruction
+  - TensorFlow
+  - Keras
+preferred-citation:
+  type: article
+  title: "nASR: An End-to-End Trainable Neural Layer for Channel-Level EEG Artifact Subspace Reconstruction in Real-Time BCI"
+  authors:
+    - family-names: Sarkar
+      given-names: Shantanu
+    - family-names: Contreras-Vidal
+      given-names: Jose L.
+  year: 2026
+  journal: arXiv
+  issue: "2605.14941"
+  url: "https://arxiv.org/abs/2605.14941"
