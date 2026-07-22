@@ -36,7 +36,7 @@ dependencies = [
 
 [project.urls]
 Paper = "https://arxiv.org/abs/2605.14941"
-Repository = "https://github.com/YOUR-USERNAME/nASR"
+Repository = "https://github.com/ShanSarkar75/nASR"
 
 [tool.setuptools]
 py-modules = ["nASR"]

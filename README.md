@@ -24,17 +24,17 @@ LICENSE             MIT license
 ### Option 1: Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nASR.git
+git clone https://github.com/ShanSarkar75/nASR.git
 cd nASR
 python -m pip install -r requirements.txt
 ```
 
 ### Option 2: Install directly from GitHub
 
-After replacing `YOUR-USERNAME` with the repository owner's GitHub username:
+After replacing `ShanSarkar75` with the repository owner's GitHub username:
 
 ```bash
-python -m pip install "git+https://github.com/YOUR-USERNAME/nASR.git"
+python -m pip install "git+https://github.com/ShanSarkar75/nASR.git"
 ```
 
 ## Basic usage
